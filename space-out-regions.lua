@@ -1,15 +1,18 @@
 -- Editor script to space out selected regions by a duration given in seconds (floating point seconds allowed)
 -- Tested with MixBus 10.2.3 and Ardour 8.6.0
 
+-- TODO: This is still incomplete, it does work, but has glitches
+-- TODO: There is a bug in this: if regions are distributed accross multiple tracks, things don't go right
+-- The shifting of positons must be track-aware in order to work properly
+
+
+
 ardour {
     ["type"]    = "EditorAction",
     name        = "Space out selected regions",
     license     = "MIT",
     author      = "Niels Ott painfully inspired by an LLM"
 }
-
--- TODO: There is a bug in this: if regions are distributed accross multiple tracks, things don't go right
--- The shifting of positons must be track-aware in order to work properly
 
 
 function factory ()
